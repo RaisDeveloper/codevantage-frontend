@@ -1,27 +1,64 @@
-# OnlineLearning
+# CodeVantage LMS
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 16.2.16.
+A simple and modern Learning Management System built using Angular.
 
-## Development server
+---
 
-Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The application will automatically reload if you change any of the source files.
+# Prerequisites
+Before running the project, make sure the following are installed:
 
-## Code scaffolding
+- Node.js (v16 or later)
+- Angular CLI  
+```bash
+npm install -g @angular/cli
 
-Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
+Running the Application
+1. Install dependencies
+npm install
 
-## Build
+2. Start the development server
+ng serve
 
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory.
 
-## Running unit tests
+The app will run on:
+http://localhost:4200/
 
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
+Project Structure (Basic Overview)
+src/
+ ├── app/
+ │    ├── features/       # Application modules/pages
+ │    ├── shared/         # Reusable components
+ │    ├── core/           # guards, interceptors, services
+ ├── assets/              # Images, static files
+ ├── environments/        # Environment configs
 
-## Running end-to-end tests
+# Authentication
 
-Run `ng e2e` to execute the end-to-end tests via a platform of your choice. To use this command, you need to first add a package that implements end-to-end testing capabilities.
+JWT token-based login
 
-## Further help
+Protected routes using AuthGuard
 
-To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.io/cli) page.
+Token stored in localStorage
+
+# Build for Production
+ng build --prod
+
+
+Output will be available in the dist/ folder.
+
+# Git Commands (Basic)
+
+Clone the project:
+
+git clone <repo-url>
+
+
+Pull latest changes:
+
+git pull origin main
+
+
+Push changes:
+
+git push origin main
+

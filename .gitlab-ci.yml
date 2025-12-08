@@ -1,0 +1,26 @@
+stages:
+  - build
+  - test
+  - deploy
+
+build_job:
+  stage: build
+  script:
+    - echo "Building project..."
+    - mvn clean install -DskipTests
+  artifacts:
+    paths:
+      - target/
+
+test_job:
+  stage: test
+  script:
+    - echo "Running tests..."
+    - mvn test
+
+deploy_job:
+  stage: deploy
+  script:
+    - echo "Deploying application..."
+    # your deployment commands here
+  when: manual
