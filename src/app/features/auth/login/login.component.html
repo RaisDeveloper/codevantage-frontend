@@ -2,11 +2,31 @@
   <div class="login-card">
     <h2>Login</h2>
 
-    <form>
-      <input type="text" placeholder="Email" required />
-      <input type="password" placeholder="Password" required />
+    <form [formGroup]="loginForm" (ngSubmit)="submit()">
 
-      <button type="submit">Login</button>
+      <input
+        type="text"
+        formControlName="email"
+        placeholder="Email"
+        required
+      />
+
+      <input
+        type="password"
+        formControlName="password"
+        placeholder="Password"
+        required
+      />
+
+      <button type="submit" [disabled]="loading">
+        {{ loading ? "Logging in..." : "Login" }}
+      </button>
+
     </form>
+
+    <!-- Error message -->
+    <p *ngIf="errorMessage" class="error-msg">
+      {{ errorMessage }}
+    </p>
   </div>
 </div>

@@ -38,7 +38,8 @@ export class LoginComponent {
     this.auth.login(this.loginForm.value).subscribe({
       next: (res) => {
         this.loading = false;
-        this.router.navigate(['/dashboard']);
+        console.log(res, ' - run');
+        // this.router.navigate(['/dashboard']);
       },
       error: (err) => {
         this.loading = false;
